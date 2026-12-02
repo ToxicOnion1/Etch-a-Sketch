@@ -1,0 +1,16 @@
+#container {
+    box-sizing: border-box;
+    display: flex;
+    border: 1px solid black;
+    width: 840px;
+    height: 840px;
+    flex-flow: wrap;
+    gap: 0px;
+    justify-content: flex-start;
+    align-content: flex-start;
+}
+
+.box {
+    box-sizing: border-box;
+    border: 1px solid lightgray;   
+}
