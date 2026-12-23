@@ -24,7 +24,7 @@ function color(grid) {
     })
 }
 
-const gridBtn = document.querySelector("button");
+const gridBtn = document.getElementById("grid-button");
 gridBtn.addEventListener("click", (event) => {
     let amount = prompt("Enter new grid")
     if (amount > 100) {
@@ -35,6 +35,14 @@ gridBtn.addEventListener("click", (event) => {
         div.replaceChildren();
         createGrid(amount);
     }
+})
+
+const clearBtn = document.getElementById("clear-button");
+clearBtn.addEventListener("click", () => {
+    const boxes = document.querySelectorAll(".box");
+    boxes.forEach((box) => {
+        box.style.backgroundColor = "";
+    });
 })
 
 

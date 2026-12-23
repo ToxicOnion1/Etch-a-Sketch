@@ -10,6 +10,12 @@
     align-content: flex-start;
 }
 
+.controls {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
 .box {
     box-sizing: border-box;
     border: 1px solid lightgray;   
